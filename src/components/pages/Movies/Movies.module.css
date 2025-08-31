@@ -1,0 +1,47 @@
+.container {
+  padding: 20px;
+}
+
+.form {
+  margin-bottom: 20px;
+}
+
+.input {
+  padding: 8px;
+  font-size: 16px;
+  margin-right: 10px;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+}
+
+.button {
+  padding: 8px 14px;
+  font-size: 16px;
+  background: #0077ff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: #005ccc;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+}
+
+.item {
+  margin-bottom: 8px;
+}
+
+.link {
+  text-decoration: none;
+  color: #222;
+}
+
+.link:hover {
+  color: #0077ff;
+}
